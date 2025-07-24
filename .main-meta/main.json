@@ -4,7 +4,7 @@
     "content": {
         "metaDataVersion": "1.3.0",
         "name": "com.microchip.mcu8.mplabx.project.pic16f17576-curiosity-nano-qt7-mplab-mcc",
-        "version": "1.0.0 ",
+        "version": "1.0.0",
         "displayName": "Self Capacitance Example using QT7 XPRO for PIC16F17576 family",
         "projectName": "pic16f17576-curiosity-nano-qt7-mplab-mcc",
         "shortDescription": "This code example demonstrates how to use QT7 Xplained Pro with PIC16F17576 microcontroller",
