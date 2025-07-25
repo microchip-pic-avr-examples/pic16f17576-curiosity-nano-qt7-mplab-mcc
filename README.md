@@ -8,7 +8,7 @@
    </picture>
 </a>
 
-# Self-Capacitance Touch Sensors Example using QT7 Xplained Pro and PIC16F17576 Curiosity Nano Evaluation Kit
+# Self-Capacitance Touch Sensors Example Using QT7 Xplained Pro and PIC16F17576 Curiosity Nano Evaluation Kit
 
 This example showcases a self-capacitance touch application using the PIC16F17576 Curiosity Nano Evaluation Kit in combination with the QT7 Xplained Pro extension board. The project offers user feedback for touch events either through the on-board LEDs on the QT7 XPRO or by displaying data on a PC using MPLAB® Data Visualizer over USB.
 
@@ -36,7 +36,7 @@ This example showcases a self-capacitance touch application using the PIC16F1757
 
 ## Setup
 
-The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC16F17576 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC16F17576 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serves as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
+The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC16F17576 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC16F17576 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serve as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
 
 <br>![pic16f17576_qt7](images/pic16f17576_qt7.jpeg)<br>
 
@@ -51,10 +51,10 @@ Once the setup is ready, open the application project in IDE, build the project 
 ### Monitoring Touch Data in MPLAB® Data Visualizer 
 
 Configure the COM Port:
-   - Select Autoconfigure in __Variable Streamers__ tab
+   - Select Auto-configure in __Variable Streamers__ tab
    - Select the correct COM port in source
    - Configuration files are stored as part of the project source files
-   - In Auto Configure Options, browse the `pic16f17576-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click on Select Folder
+   - In Auto-configure Options, browse the `pic16f17576-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click on Select Folder
    - Update the Baud Rate to __38400__ in COM Settings
    - Start streaming for COM data
 
