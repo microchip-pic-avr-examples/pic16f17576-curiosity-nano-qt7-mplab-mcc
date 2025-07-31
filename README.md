@@ -22,7 +22,7 @@ This example showcases a self-capacitance touch application using the PIC16F1757
 ## Software Used
 
 - [MPLAB® X IDE v6.25.0](https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide) or newer
-- [MPLAB® XC8 v3.0.0](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) or newer compiler
+- [MPLAB® XC8 v3.0.0](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) or newer
 - [MPLAB® Code Configurator v5.6.2)](https://www.microchip.com/mplab/mplab-code-configurator) or newer
 - [Microchip PIC16F1xxxx DFP v1.27.418)](https://packs.download.microchip.com/) or newer
 
@@ -54,7 +54,7 @@ Configure the COM Port:
    - Select Auto-configure in __Variable Streamers__ tab
    - Select the correct COM port in source
    - Configuration files are stored as part of the project source files
-   - In Auto-configure Options, browse the `pic16f17576-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click on Select Folder
+   - In Auto-configure Options, browse the `pic16f17576-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click Select Folder
    - Update the Baud Rate to __38400__ in COM Settings
    - Start streaming for COM data
 
@@ -65,4 +65,4 @@ For a more detailed procedure for Data Visualization, refer to [Visualize Touch 
 
 ## Summary
 
-This example project showcases how to interface the QT7 Self-Capacitance extension header with the PIC16F17576 microcontroller. It leverages the Analog to Digital Converter(ADC) in Capacitive Voltage Divider(CVD) mode to enable touch sensing and supports Universal Asynchronous Receiver and Transmitter(UART) communication on the PIC16F17576. The application detects touch inputs from the self-capacitance buttons and slider on the QT7 XPRO board. When a touch is registered, the corresponding LED for each button or slider position lights up. Additional touch parameters can be monitored in MPLAB® Data Visualizer using the provided datastreamer files.
+This example project showcases how to interface the QT7 Self-Capacitance extension header with the PIC16F17576 microcontroller. It leverages the Analog-to-Digital Converter (ADC) in Capacitive Voltage Divider (CVD) mode to enable touch sensing and supports Universal Asynchronous Receiver and Transmitter (UART) communication on the PIC16F17576. The application detects touch inputs from the self-capacitance buttons and slider on the QT7 XPRO board. When a touch is registered, the corresponding LED for each button or slider position lights up. Additional touch parameters can be monitored in MPLAB® Data Visualizer using the provided datastreamer files.
